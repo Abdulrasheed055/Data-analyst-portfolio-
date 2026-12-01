@@ -30,7 +30,7 @@ This repository serves as a showcase of my data analytics projects, skills, and 
    
    - Python(click  project title to view👇)
      - [Multi-Asset Financial Market Intelligence & Risk Analytics System](https://github.com/Abdulrasheed055/Multi-Asset-Financial-Market-Intelligence-Risk-Analytics-System)
-     -[Comprehensive Sales Analysis project](https://github.com/Abdulrasheed055/Data-Analytics-with-Oasis-Infobyte-Sales-Analysis-Project-)
+      - [Comprehensive Sales Analysis project](https://github.com/Abdulrasheed055/Data-Analytics-with-Oasis-Infobyte-Sales-Analysis-Project-)
       - [Google play store analysis](https://github.com/Abdulrasheed055/Data-Analytics-with-Oasis-Infobyte-google-app-)
       - [New York City Airbnb](https://github.com/Abdulrasheed055/Data-Analytics-with-Oasis-Infobyte-data-cleaning-)
       - [Marketing analyst customer segmentation](https://github.com/Abdulrasheed055/Data-Analytics-with-Oasis-Infobyte-Marketing-Analytics-Customer-Segmentation)
